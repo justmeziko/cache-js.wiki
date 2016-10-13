@@ -6,7 +6,7 @@ Using the library is pretty simple
 
 **1. The Array object containing the sources**
 
->```
+>```javascript
 var resources = [
 	{
 		uri:"some url to the resource",
@@ -18,7 +18,7 @@ var resources = [
 
 **2. implementing the library**
 
->```
+>```javascript
 _cache(resources, function(){
 	// Make this your window.onload
 	alert('Finished Loading :)');
